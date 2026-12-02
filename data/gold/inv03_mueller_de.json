@@ -1,0 +1,29 @@
+{
+  "invoice": {
+    "vendor_name": "Müller Software GmbH",
+    "vendor_tax_id": "DE123456789",
+    "invoice_number": "2026-0789",
+    "issue_date": "2026-09-02",
+    "due_date": "2026-10-02",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Lizenz \"Pro\" (jährlich)",
+        "quantity": 5,
+        "unit_price": 120.0,
+        "amount": 600.0
+      },
+      {
+        "description": "Premium-Support",
+        "quantity": 1,
+        "unit_price": 150.0,
+        "amount": 150.0
+      }
+    ],
+    "subtotal": 750.0,
+    "tax": 142.5,
+    "total": 892.5
+  },
+  "expect_needs_review": false,
+  "note": "German format: DD.MM.YYYY dates and decimal commas."
+}

@@ -1,0 +1,35 @@
+{
+  "invoice": {
+    "vendor_name": "Northwind Traders",
+    "vendor_tax_id": null,
+    "invoice_number": "NW-30418",
+    "issue_date": "2026-09-18",
+    "due_date": "2026-10-18",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Chai",
+        "quantity": 12,
+        "unit_price": 18.0,
+        "amount": 216.0
+      },
+      {
+        "description": "Chang",
+        "quantity": 6,
+        "unit_price": 19.0,
+        "amount": 114.0
+      },
+      {
+        "description": "Shipping & handling",
+        "quantity": 1,
+        "unit_price": 25.0,
+        "amount": 25.0
+      }
+    ],
+    "subtotal": 355.0,
+    "tax": 21.3,
+    "total": 376.3
+  },
+  "expect_needs_review": false,
+  "note": "Two dates and two numbers: must pick invoice date and invoice number, not the order ones."
+}

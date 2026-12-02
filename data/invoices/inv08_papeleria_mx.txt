@@ -1,0 +1,12 @@
+PAPELERÍA EL SOL, S.A. DE C.V.
+RFC: PES010203AB1
+Folio: F-9921          Fecha: 2026-10-08
+Moneda: MXN (pesos mexicanos)
+
+Cantidad  Concepto                   Precio unitario   Importe
+20        Cuaderno profesional 100h        35.00        700.00
+5         Plumas gel (caja c/12)           89.00        445.00
+
+Subtotal                                             1,145.00
+IVA 16%                                                183.20
+Total                                                1,328.20

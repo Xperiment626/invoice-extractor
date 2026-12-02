@@ -1,0 +1,22 @@
+{
+  "invoice": {
+    "vendor_name": "Laura Gómez",
+    "vendor_tax_id": null,
+    "invoice_number": "INV-2026-014",
+    "issue_date": "2026-11-20",
+    "due_date": null,
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Logo design package (3 concepts, 2 revision rounds, final files)",
+        "quantity": 1,
+        "unit_price": 800.0,
+        "amount": 800.0
+      }
+    ],
+    "subtotal": 800.0,
+    "tax": 0.0,
+    "total": 800.0
+  },
+  "expect_needs_review": false
+}

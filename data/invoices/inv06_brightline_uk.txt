@@ -1,0 +1,16 @@
+Brightline Consulting Ltd
+22 Old Street, London EC1V 9HL
+VAT Reg No: GB 987 6543 21
+
+INVOICE
+Invoice no: BL/2026/331
+Invoice date: 30 September 2026
+Payment due: 30 October 2026
+
+Description                          Days/Qty   Rate        Amount
+Strategy workshop (day rate)         2          £950.00     £1,900.00
+Travel expenses                      1          £135.40       £135.40
+
+Subtotal                                                  £2,035.40
+VAT @ 20%                                                   £407.08
+Total                                                     £2,442.48

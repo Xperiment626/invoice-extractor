@@ -1,0 +1,13 @@
+NORTHWIND TRADERS
+Order date: 09/15/2026          Invoice date: 09/18/2026
+Order No: SO-88120              Invoice No: NW-30418
+Ship to: SmartStrads, Quito     Due: 10/18/2026
+
+Product             Qty    Price     Line total
+Chai                12     18.00     216.00
+Chang               6      19.00     114.00
+Shipping & handling 1      25.00      25.00
+
+Subtotal                             355.00
+Sales tax (6%)                        21.30
+Invoice total (USD)                  376.30

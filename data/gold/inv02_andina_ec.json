@@ -1,0 +1,29 @@
+{
+  "invoice": {
+    "vendor_name": "Distribuidora Andina S.A.",
+    "vendor_tax_id": "1792345678001",
+    "invoice_number": "001-002-000004571",
+    "issue_date": "2026-10-15",
+    "due_date": null,
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Servicio de mantenimiento",
+        "quantity": 1,
+        "unit_price": 250.0,
+        "amount": 250.0
+      },
+      {
+        "description": "Repuesto filtro de aire",
+        "quantity": 3,
+        "unit_price": 18.4,
+        "amount": 55.2
+      }
+    ],
+    "subtotal": 305.2,
+    "tax": 45.78,
+    "total": 350.98
+  },
+  "expect_needs_review": false,
+  "note": "DD/MM/YYYY date; Ecuador uses USD."
+}

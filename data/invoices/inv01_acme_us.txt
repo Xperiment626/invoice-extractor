@@ -1,0 +1,19 @@
+ACME OFFICE SUPPLY
+1200 Market St, Suite 4, Austin, TX 78701
+Phone (512) 555-0144
+
+INVOICE
+
+Invoice #: A-10023                 Date: 11/03/2026
+Bill To: SmartStrads LLC           Due Date: 12/03/2026
+Terms: Net 30
+
+QTY   DESCRIPTION                     UNIT PRICE     AMOUNT
+10    Copy paper, letter, 10-ream box     42.50      425.00
+2     Toner cartridge HP 58A              89.99      179.98
+
+                                    SUBTOTAL        604.98
+                                    SALES TAX 8.25%  49.91
+                                    TOTAL (USD)     654.89
+
+Thank you for your business!

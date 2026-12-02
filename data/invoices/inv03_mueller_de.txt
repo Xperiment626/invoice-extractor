@@ -1,0 +1,16 @@
+Müller Software GmbH · Hauptstraße 12 · 10115 Berlin
+USt-IdNr.: DE123456789
+
+RECHNUNG
+
+Rechnungsnummer: 2026-0789
+Rechnungsdatum: 02.09.2026
+Fällig am: 02.10.2026
+
+Pos.  Bezeichnung              Menge   Einzelpreis    Gesamt
+1     Lizenz "Pro" (jährlich)  5       120,00 €       600,00 €
+2     Premium-Support          1       150,00 €       150,00 €
+
+Nettobetrag                                           750,00 €
+zzgl. 19 % MwSt.                                      142,50 €
+Rechnungsbetrag                                       892,50 €

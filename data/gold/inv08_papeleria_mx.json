@@ -1,0 +1,28 @@
+{
+  "invoice": {
+    "vendor_name": "Papelería El Sol, S.A. de C.V.",
+    "vendor_tax_id": "PES010203AB1",
+    "invoice_number": "F-9921",
+    "issue_date": "2026-10-08",
+    "due_date": null,
+    "currency": "MXN",
+    "line_items": [
+      {
+        "description": "Cuaderno profesional 100h",
+        "quantity": 20,
+        "unit_price": 35.0,
+        "amount": 700.0
+      },
+      {
+        "description": "Plumas gel (caja c/12)",
+        "quantity": 5,
+        "unit_price": 89.0,
+        "amount": 445.0
+      }
+    ],
+    "subtotal": 1145.0,
+    "tax": 183.2,
+    "total": 1328.2
+  },
+  "expect_needs_review": false
+}

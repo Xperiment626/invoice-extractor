@@ -1,0 +1,13 @@
+CloudNest Hosting, Inc.
+Invoice CN-55812
+Invoice date: Nov 1, 2026
+Due date: Nov 15, 2026
+
+Item                         Qty    Unit      Amount
+Pro plan (annual)            1      480.00    480.00
+Extra storage (50 GB)        4      12.00      48.00
+Discount PROMO10 (10%)       1     -52.80     -52.80
+
+Subtotal                                     475.20
+Tax                                            0.00
+Total due (USD)                              475.20

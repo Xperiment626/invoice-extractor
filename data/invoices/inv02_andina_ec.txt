@@ -1,0 +1,17 @@
+DISTRIBUIDORA ANDINA S.A.
+RUC: 1792345678001
+Av. Amazonas N34-120, Quito - Ecuador
+
+FACTURA
+No. 001-002-000004571
+Fecha de emisión: 15/10/2026
+Cliente: Iñaki Manosalvas   C.I.: 1712345678
+
+Cant.  Descripción                      P. Unit.    Total
+1      Servicio de mantenimiento        250.00      250.00
+3      Repuesto filtro de aire           18.40       55.20
+
+                         SUBTOTAL 15%:  305.20
+                         IVA 15%:        45.78
+                         VALOR TOTAL:   350.98
+Forma de pago: Transferencia (USD)

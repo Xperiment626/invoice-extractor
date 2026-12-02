@@ -1,0 +1,28 @@
+{
+  "invoice": {
+    "vendor_name": "Acme Office Supply",
+    "vendor_tax_id": null,
+    "invoice_number": "A-10023",
+    "issue_date": "2026-11-03",
+    "due_date": "2026-12-03",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Copy paper, letter, 10-ream box",
+        "quantity": 10,
+        "unit_price": 42.5,
+        "amount": 425.0
+      },
+      {
+        "description": "Toner cartridge HP 58A",
+        "quantity": 2,
+        "unit_price": 89.99,
+        "amount": 179.98
+      }
+    ],
+    "subtotal": 604.98,
+    "tax": 49.91,
+    "total": 654.89
+  },
+  "expect_needs_review": false
+}

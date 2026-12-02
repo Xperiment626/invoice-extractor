@@ -1,0 +1,11 @@
+TECNOSUR CIA. LTDA.         R.U.C. 0991234567001
+Guayaqu1l - Ecuad0r     FACTURA   001-001-000128833
+Fecha: 03/11/2026     Cl1ente: SMARTSTRADS
+-------------------------------------------------
+CANT DESCRIPCION                 P.UNIT     V.TOTAL
+2    Laptop Lenovo ThinkPad E14  645,00    1.290,00
+2    Mouse inalambrico           12,50        25,00
+-------------------------------------------------
+SUBTOTAL                                  1.315,00
+IVA 15%                                     197,25
+T0TAL USD                                 1.512,25

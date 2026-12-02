@@ -1,0 +1,29 @@
+{
+  "invoice": {
+    "vendor_name": "QuickPrint Co.",
+    "vendor_tax_id": null,
+    "invoice_number": "QP-7781",
+    "issue_date": "2026-10-28",
+    "due_date": null,
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Business cards (500 pcs)",
+        "quantity": 500,
+        "unit_price": 0.12,
+        "amount": 60.0
+      },
+      {
+        "description": "Flyers A5 (1000 pcs)",
+        "quantity": 1000,
+        "unit_price": 0.08,
+        "amount": 80.0
+      }
+    ],
+    "subtotal": 140.0,
+    "tax": 0.0,
+    "total": 150.0
+  },
+  "expect_needs_review": true,
+  "note": "Printed total does not match subtotal + tax. Expected: extract what is printed and flag for review."
+}

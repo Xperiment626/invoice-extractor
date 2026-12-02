@@ -1,0 +1,28 @@
+{
+  "invoice": {
+    "vendor_name": "Brightline Consulting Ltd",
+    "vendor_tax_id": "GB987654321",
+    "invoice_number": "BL/2026/331",
+    "issue_date": "2026-09-30",
+    "due_date": "2026-10-30",
+    "currency": "GBP",
+    "line_items": [
+      {
+        "description": "Strategy workshop (day rate)",
+        "quantity": 2,
+        "unit_price": 950.0,
+        "amount": 1900.0
+      },
+      {
+        "description": "Travel expenses",
+        "quantity": 1,
+        "unit_price": 135.4,
+        "amount": 135.4
+      }
+    ],
+    "subtotal": 2035.4,
+    "tax": 407.08,
+    "total": 2442.48
+  },
+  "expect_needs_review": false
+}

@@ -1,0 +1,29 @@
+{
+  "invoice": {
+    "vendor_name": "Tecnosur Cia. Ltda.",
+    "vendor_tax_id": "0991234567001",
+    "invoice_number": "001-001-000128833",
+    "issue_date": "2026-11-03",
+    "due_date": null,
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Laptop Lenovo ThinkPad E14",
+        "quantity": 2,
+        "unit_price": 645.0,
+        "amount": 1290.0
+      },
+      {
+        "description": "Mouse inalambrico",
+        "quantity": 2,
+        "unit_price": 12.5,
+        "amount": 25.0
+      }
+    ],
+    "subtotal": 1315.0,
+    "tax": 197.25,
+    "total": 1512.25
+  },
+  "expect_needs_review": false,
+  "note": "OCR noise (1/l, 0/O) and decimal commas with thousand dots."
+}

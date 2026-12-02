@@ -1,0 +1,10 @@
+QuickPrint Co.
+Invoice QP-7781
+Date: 10/28/2026
+
+Business cards (500 pcs)     500 x 0.12      60.00
+Flyers A5 (1000 pcs)        1000 x 0.08      80.00
+
+Subtotal                                   140.00
+Tax                                          0.00
+TOTAL                                      150.00

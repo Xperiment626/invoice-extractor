@@ -1,0 +1,34 @@
+{
+  "invoice": {
+    "vendor_name": "CloudNest Hosting, Inc.",
+    "vendor_tax_id": null,
+    "invoice_number": "CN-55812",
+    "issue_date": "2026-11-01",
+    "due_date": "2026-11-15",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Pro plan (annual)",
+        "quantity": 1,
+        "unit_price": 480.0,
+        "amount": 480.0
+      },
+      {
+        "description": "Extra storage (50 GB)",
+        "quantity": 4,
+        "unit_price": 12.0,
+        "amount": 48.0
+      },
+      {
+        "description": "Discount PROMO10 (10%)",
+        "quantity": 1,
+        "unit_price": -52.8,
+        "amount": -52.8
+      }
+    ],
+    "subtotal": 475.2,
+    "tax": 0.0,
+    "total": 475.2
+  },
+  "expect_needs_review": false
+}
