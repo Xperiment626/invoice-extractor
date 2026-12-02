@@ -1,5 +1,7 @@
 # invoice-extractor
 
+[![ci](https://github.com/Xperiment626/invoice-extractor/actions/workflows/ci.yml/badge.svg)](https://github.com/Xperiment626/invoice-extractor/actions/workflows/ci.yml)
+
 **Turn invoices (text, PDF or images) into validated JSON with Claude, and measure how well it works before you trust it.**
 
 Built for accounts-payable style workloads: invoices from many vendors, countries and formats (US, Ecuador, Germany, UK, Mexico; dates day-first or month-first; `1.290,00` vs `1,290.00`; noisy OCR). The goal is not just "call an LLM and get JSON". It's knowing which results you can post automatically and which need a person.
